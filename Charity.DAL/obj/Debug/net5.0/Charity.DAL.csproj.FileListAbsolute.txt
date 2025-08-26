@@ -1,0 +1,48 @@
+C:\Users\Dell\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.deps.json
+C:\Users\Dell\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.AssemblyInfo.cs
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\refint\Charity.DAL.dll
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\ref\Charity.DAL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.deps.json
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.AssemblyInfo.cs
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\refint\Charity.DAL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\ref\Charity.DAL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.deps.json
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.AssemblyInfo.cs
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\refint\Charity.DAL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.DAL\obj\Debug\net5.0\ref\Charity.DAL.dll
+C:\Users\Dell\Desktop\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.deps.json
+C:\Users\Dell\Desktop\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\Charity\Charity.DAL\bin\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.AssemblyInfo.cs
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\refint\Charity.DAL.dll
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\Charity\Charity.DAL\obj\Debug\net5.0\ref\Charity.DAL.dll

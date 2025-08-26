@@ -1,0 +1,60 @@
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.AssemblyInfo.cs
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.deps.json
+C:\Users\Dell\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.dll
+C:\Users\Dell\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.pdb
+C:\Users\Dell\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.CopyComplete
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.dll
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\refint\Charity.BL.dll
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.pdb
+C:\Users\Dell\source\repos\Charity\Charity.BL\obj\Debug\net5.0\ref\Charity.BL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.deps.json
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.pdb
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.AssemblyInfo.cs
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.CopyComplete
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\refint\Charity.BL.dll
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.pdb
+C:\Users\Dell\Desktop\source\repos\Charity\Charity.BL\obj\Debug\net5.0\ref\Charity.BL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.deps.json
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.pdb
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\bin\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.AssemblyInfo.cs
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.CopyComplete
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\refint\Charity.BL.dll
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.pdb
+C:\Users\Dell\Desktop\منة الله حسن محمد _1751711036_تقنية المعلومات والحوسبة(IT)_MenatAllah Hassan Mohamed_Charity\source\repos\Charity\Charity.BL\obj\Debug\net5.0\ref\Charity.BL.dll
+C:\Users\Dell\Desktop\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.deps.json
+C:\Users\Dell\Desktop\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.dll
+C:\Users\Dell\Desktop\Charity\Charity.BL\bin\Debug\net5.0\Charity.BL.pdb
+C:\Users\Dell\Desktop\Charity\Charity.BL\bin\Debug\net5.0\Charity.DAL.dll
+C:\Users\Dell\Desktop\Charity\Charity.BL\bin\Debug\net5.0\Charity.DAL.pdb
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.AssemblyInfo.cs
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.csproj.CopyComplete
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.dll
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\refint\Charity.BL.dll
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\Charity.BL.pdb
+C:\Users\Dell\Desktop\Charity\Charity.BL\obj\Debug\net5.0\ref\Charity.BL.dll
